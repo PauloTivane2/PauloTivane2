@@ -1,111 +1,40 @@
-<div align="center">
+<a href="https://tivane.kodeza.dev/"><img src="./assets/paulo-terrain.svg" width="100%" alt="Paulo Tivane — Mobile and Web Developer based in Beira, Mozambique"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:01403A,100:B5F230&height=200&section=header&text=Paulo%20Tivane&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineer%20%7C%20Software%20%26%20Mobile%20Development&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
+<p align="center">
+  <strong><a href="https://tivane.kodeza.dev/">Portfolio ↗</a></strong> &nbsp; · &nbsp;
+  <a href="https://kodeza.dev/">Kodeza</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/paulo-babucho-issaca-tivane-542b24363">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://x.com/tivanepaulo2">X</a>
+</p>
 
-<a href="https://tivane.kodeza.dev/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-tivane.kodeza.dev-01403A?style=for-the-badge&logo=googlechrome&logoColor=B5F230" />
-</a>
-<a href="https://kodeza.dev">
-  <img src="https://img.shields.io/badge/STARTUP-kodeza.dev-01403A?style=for-the-badge&logo=rocket&logoColor=B5F230" />
-</a>
-<a href="https://www.linkedin.com/in/paulo-babucho-issaca-tivane-542b24363">
-  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+I build **mobile apps that work offline** and web tools that help teams make sense of location data. I’m a final-year Computer Engineering student at Universidade Zambeze in Beira, Mozambique.
 
-<br/><br/>
+## Selected work
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=01403A&center=true&vCenter=true&width=650&lines=Final-year+Computer+Engineering+Student+%40+UNIZA;Building+Txeneza+%E2%80%94+Georeferenced+Waste+Mapping+Platform;Flutter+%7C+Next.js+%7C+Supabase+%7C+Mapbox+%7C+Gemini+API;Open+to+Software+%26+Mobile+Development+Opportunities" alt="Typing SVG" />
-</a>
+### [Txeneza](https://github.com/PauloTivane2/txeneza-web) · Urban waste mapping
 
-</div>
+How can residents report waste when they have no signal? For my final-year project, I built a mobile app that saves reports offline and syncs them when connectivity returns. On the web dashboard, municipal teams can spot clusters of reports on a map, prioritise cleanups and track each case through resolution.
 
-<br/>
+In my project tests, the image classifier reached **97.5% accuracy** and **95% of offline sync attempts succeeded**.
 
-## Profile
+`Flutter` `Next.js` `Supabase` `PostGIS` `Mapbox GL` `Gemini API`
 
-Final-year Computer Engineering student at Universidade Zambeze (UNIZA), Beira, Mozambique, completing a monograph on Txeneza, a georeferenced solid waste mapping platform built with Flutter, Next.js, Supabase and the Gemini API. Experienced in mobile and web development, applied AI integration, and spatial data systems, with a focus on offline-first architecture and production-grade engineering practices.
+### [ITED](https://github.com/PauloTivane2/ITED) · Community website
 
-<br/>
+A website for Igreja Internacional Tenda do Encontro com Deus in Beira. It pairs a responsive interface with a content management system so the church team can update the site without editing code.
 
-## Current Focus
+`React` `TypeScript` `Vite` `Tailwind CSS` `Framer Motion` `GSAP`
 
-| Area | Details |
-|---|---|
-| Primary Project | Txeneza — mobile and web platform for smart waste management |
-| Stack | Flutter, Next.js, Supabase, PostGIS, Mapbox GL, Gemini API |
-| Key Results | 97.5% image classification accuracy, 95% offline sync success rate |
-| Academic | Final-year monograph defense, Computer Engineering, UNIZA |
+<details>
+<summary>GitHub activity and languages</summary>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:01403A,100:B5F230&height=3&width=100%25" width="100%"/>
-</div>
+<p align="center">
+  <img src="./profile/stats.svg" width="56%" alt="Paulo Tivane’s GitHub activity">
+  <img src="./profile/top-langs.svg" width="42%" alt="Most used languages across repositories">
+</p>
 
-<br/>
+</details>
 
-## Technical Skills
+---
 
-<div align="center">
-
-<img src="./assets/tech-stack.svg" width="100%"/>
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:01403A,100:B5F230&height=3&width=100%25" width="100%"/>
-</div>
-
-<br/>
-
-## GitHub Statistics
-
-<div align="center">
-
-<img src="./profile/stats.svg" height="165"/>
-<img src="./profile/top-langs.svg" height="165"/>
-
-</div>
-
-<sub>Estes cartões são gerados diretamente no teu repositório por uma GitHub Action (ver <code>readme-stats.yml</code> em anexo), em vez de dependerem de um serviço público externo — mais estável e mais rápido a carregar.</sub>
-
-<br/>
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=paulotivane2&theme=minimal&hide_border=true&color=01403A&line=01403A&point=B5F230&area=true&area_color=B5F230" width="100%"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:01403A,100:B5F230&height=3&width=100%25" width="100%"/>
-</div>
-
-<br/>
-
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/paulotivane2/paulotivane2/output/github-contribution-grid-snake.svg" width="100%"/>
-
-</div>
-
-<sub>Este componente anima-se sozinho a cada contribuição, através de uma GitHub Action que corre automaticamente (ver ficheiro <code>snake.yml</code> em anexo). Basta adicioná-la ao repositório uma única vez.</sub>
-
-<br/>
-
-## Contact
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulo-babucho-issaca-tivane-542b24363)
-[![Website](https://img.shields.io/badge/Portfolio-01403A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tivane.kodeza.dev/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tivanepaulo2)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B5F230,100:01403A&height=90&section=footer" width="100%"/>
+**Open to mobile and web development opportunities.** [Get in touch on LinkedIn ↗](https://www.linkedin.com/in/paulo-babucho-issaca-tivane-542b24363)
