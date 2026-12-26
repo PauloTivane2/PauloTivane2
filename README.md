@@ -2,8 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:01403A,100:B5F230&height=200&section=header&text=Paulo%20Tivane&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineer%20%7C%20Software%20%26%20Mobile%20Development&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
 
-<a href="https://tivaneverse.me">
-  <img src="https://img.shields.io/badge/PORTFOLIO-tivaneverse.me-01403A?style=for-the-badge&logo=googlechrome&logoColor=B5F230" />
+<a href="https://tivane.kodeza.dev/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-tivane.kodeza.dev-01403A?style=for-the-badge&logo=googlechrome&logoColor=B5F230" />
 </a>
 <a href="https://kodeza.dev">
   <img src="https://img.shields.io/badge/STARTUP-kodeza.dev-01403A?style=for-the-badge&logo=rocket&logoColor=B5F230" />
@@ -103,7 +103,7 @@ Final-year Computer Engineering student at Universidade Zambeze (UNIZA), Beira, 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulo-babucho-issaca-tivane-542b24363)
-[![Website](https://img.shields.io/badge/Portfolio-01403A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tivaneverse.me)
+[![Website](https://img.shields.io/badge/Portfolio-01403A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tivane.kodeza.dev/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tivanepaulo2)
 
 </div>
